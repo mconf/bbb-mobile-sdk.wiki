@@ -60,3 +60,7 @@ $ export PATH=$PATH:$ANDROID_HOME/tools
 ```
 
 If it results in a error with gradle:
+
+```
+$ cd android && ./gradlew clean
+```
