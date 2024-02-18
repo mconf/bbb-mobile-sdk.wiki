@@ -13,7 +13,7 @@ chat controls (clear, save…) | ✅ | ❌ | ❌
 private chat | ✅ | ❌ | ❌
 record | ✅ | ✅ | ✅
 lock viewers controls | ✅ | ❌ | ❌
-change media devices | ✅ | ❌ | ⚠️ only audio and mic. No video selector
+change media devices | ✅ | ⚠️ OS decides | ⚠️ only audio and mic. No video selector
 camera background effects | ✅ | ❌ | ❌
 bluetooth support | ✅ | ⚠️ OS decides | ✅
 guest policy | ✅ | ✅ | ✅
