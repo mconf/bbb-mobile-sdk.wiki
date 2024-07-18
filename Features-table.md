@@ -19,7 +19,7 @@ bluetooth support | ✅ | ✅ | ✅
 guest policy | ✅ | ✅ | ✅
 poll | ✅ | ✅ | ✅
 shared notes | ✅ | ✅ | ✅
-whiteboard | ✅ | ⚠️ only in fullscreen | ⚠️ only in fullscreen
+whiteboard | ✅ | ✅ | ✅
 reactions bar | ✅ | ⚠️ only raise hand | ⚠️ only raise hand
 select random user | ✅ | ❌ | ❌
 closed captions | ✅ | ❌ | ❌
