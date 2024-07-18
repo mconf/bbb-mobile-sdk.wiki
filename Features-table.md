@@ -13,13 +13,13 @@ chat controls (clear, save…) | ✅ | ❌ | ❌
 private chat | ✅ | ❌ | ❌
 record | ✅ | ✅ | ✅
 lock viewers controls | ✅ | ❌ | ❌
-change media devices | ✅ | ⚠️ OS decides | ⚠️ only audio and mic. No video selector
+change media devices | ✅ | ⚠️ only audio and mic.| ⚠️ only audio and mic.
 camera background effects | ✅ | ❌ | ❌
-bluetooth support | ✅ | ⚠️ OS decides | ✅
+bluetooth support | ✅ | ✅ | ✅
 guest policy | ✅ | ✅ | ✅
 poll | ✅ | ✅ | ✅
-shared notes | ✅ | ❌ | ❌
-whiteboard | ✅ | ❌ | ❌
+shared notes | ✅ | ✅ | ✅
+whiteboard | ✅ | ⚠️ only in fullscreen | ⚠️ only in fullscreen
 reactions bar | ✅ | ⚠️ only raise hand | ⚠️ only raise hand
 select random user | ✅ | ❌ | ❌
 closed captions | ✅ | ❌ | ❌
